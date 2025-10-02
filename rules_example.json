@@ -1,0 +1,17 @@
+{
+  "failed_login": {
+    "window_seconds": 300,
+    "threshold": 5
+  },
+  "port_scan": {
+    "window_seconds": 60,
+    "distinct_port_threshold": 10
+  },
+  "cooldown_seconds": 30,
+  "keywords": {
+    "failed": ["failed", "failure", "invalid", "denied", "authentication failure"]
+  },
+  "whitelist": {
+    "ips": ["127.0.0.1", "192.168.1.1"]
+  }
+}

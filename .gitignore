@@ -1,0 +1,10 @@
+# ignore all log files by default
+sample_logs/*.log
+
+# keep one demo log tracked (uncomment the next line if you want the demo file included)
+!sample_logs/sample_access.log
+
+# python artifacts
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,13 @@
+2025-10-02 15:03:45 Failed password for user root from 192.168.1.20 port 22
+2025-10-02 15:04:07 Failed password for user root from 192.168.1.20 port 22
+2025-10-02 15:04:10 Failed password for user root from 192.168.1.20 port 22
+2025-10-02 15:04:11 Failed password for user root from 192.168.1.20 port 22
+2025-10-02 15:04:13 Failed password for user root from 192.168.1.20 port 22
+2025-10-02 15:04:16 Failed password for user root from 192.168.1.20 port 22
+2025-10-02 15:04:20 Connection from 192.168.1.30 port: 21
+2025-10-02 15:04:21 192.168.1.30:22 connection
+2025-10-02 15:04:22 192.168.1.30:23 connection
+2025-10-02 15:04:23 192.168.1.30:25 connection
+2025-10-02 15:04:24 192.168.1.30:80 connection
+2025-10-02 15:04:25 192.168.1.30:443 connection
+2025-10-02 15:32:27 Failed password for user root from 192.168.1.20 port 22
